@@ -1,0 +1,14 @@
+# Node
+mobile/node_modules/
+mobile/npm-debug.log*
+mobile/package-lock.json
+
+# React Native
+mobile/android/
+mobile/ios/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
